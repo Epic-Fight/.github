@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/banner-light.svg" alt="ATK Studios: software, media and entertainment" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/banner-dark.svg">
+  <img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/banner-light.svg" alt="ATK Studios: software, media and entertainment" width="100%">
+</picture>
 
 <br/><br/>
 
@@ -8,19 +11,25 @@
 
 <br/>
 
-<a href="https://discord.com/invite/NbAJwj8RHg"><img src="https://img.shields.io/badge/Discord-Join%20us-6a3dff?style=for-the-badge&logo=discord&logoColor=white&labelColor=14141a" alt="Discord"/></a>
-<a href="https://www.patreon.com/bePatron?u=53051224"><img src="https://img.shields.io/badge/Patreon-Support-ff3d8b?style=for-the-badge&logo=patreon&logoColor=white&labelColor=14141a" alt="Patreon"/></a>
-<a href="https://github.com/Antikythera-Studios"><img src="https://img.shields.io/badge/GitHub-Antikythera--Studios-6a3dff?style=for-the-badge&logo=github&logoColor=white&labelColor=14141a" alt="GitHub"/></a>
+<a href="https://discord.com/invite/NbAJwj8RHg"><img src="https://img.shields.io/badge/Discord-Join%20us-27877a?style=for-the-badge&logo=discord&logoColor=white&labelColor=0d2b33" alt="Discord"/></a>
+<a href="https://www.patreon.com/bePatron?u=53051224"><img src="https://img.shields.io/badge/Patreon-Support-e5483f?style=for-the-badge&logo=patreon&logoColor=white&labelColor=0d2b33" alt="Patreon"/></a>
+<a href="https://github.com/Antikythera-Studios"><img src="https://img.shields.io/badge/GitHub-Antikythera--Studios-27877a?style=for-the-badge&logo=github&logoColor=white&labelColor=0d2b33" alt="GitHub"/></a>
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/stats-light.svg" alt="60M+ downloads, 7 published projects, 4 disciplines, 7 team members" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/stats-dark.svg">
+  <img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/stats-light.svg" alt="60M+ downloads, 7 published projects, 4 disciplines, 7 team members" width="100%">
+</picture>
 
 </div>
 
-<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/divider.svg" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/divider.svg" alt="" width="100%">
 
-<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/h-about.svg" alt="About" height="72">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/h-about-dark.svg">
+  <img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/h-about-light.svg" alt="About" height="72">
+</picture>
 
 ATK Studios is a technology-focused studio that builds solutions across gaming and entertainment. We started in modding, and our work now spans software, video production and creator management.
 
@@ -28,38 +37,44 @@ The name comes from the **Antikythera mechanism**, the earliest known analog and
 
 Our mark is the mechanism's idea in its simplest form. Three tiles, Λ, T and K, fit together into one solid piece.
 
-<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/divider.svg" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/divider.svg" alt="" width="100%">
 
-<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/h-disciplines.svg" alt="What We Do" height="72">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/h-disciplines-dark.svg">
+  <img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/h-disciplines-light.svg" alt="What We Do" height="72">
+</picture>
 
 <table>
   <tr>
     <td width="25%" valign="top">
-      <img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/icon-code.svg" width="48" alt="Software"><br/>
+      <img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/icon-code.svg" width="48" alt="Software"><br/>
       <b>Software &amp; Tools</b><br/>
       <sub>Engines, animation pipelines, exporters and developer tooling, built in the open.</sub>
     </td>
     <td width="25%" valign="top">
-      <img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/icon-cube.svg" width="48" alt="Games and mods"><br/>
+      <img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/icon-cube.svg" width="48" alt="Games and mods"><br/>
       <b>Games &amp; Mods</b><br/>
       <sub>Played by millions, across different platforms & games.</sub>
     </td>
     <td width="25%" valign="top">
-      <img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/icon-play.svg" width="48" alt="Video production"><br/>
+      <img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/icon-play.svg" width="48" alt="Video production"><br/>
       <b>Video Production</b><br/>
       <sub>Content production for games, brands and creators.</sub>
     </td>
     <td width="25%" valign="top">
-      <img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/icon-creator.svg" width="48" alt="Creator management"><br/>
+      <img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/icon-creator.svg" width="48" alt="Creator management"><br/>
       <b>Creator Management</b><br/>
       <sub>Representation and growth for small and mid-sized virtual influencers.</sub>
     </td>
   </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/divider.svg" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/divider.svg" alt="" width="100%">
 
-<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/h-flagship.svg" alt="Flagship Projects" height="72">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/h-flagship-dark.svg">
+  <img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/h-flagship-light.svg" alt="Flagship Projects" height="72">
+</picture>
 
 <table>
   <tr>
@@ -70,9 +85,9 @@ Our mark is the mechanism's idea in its simplest form. Three tiles, Λ, T and K,
       <br clear="left"/><br/>
       New mechanics, weapons and skills on top of a custom animation engine. Difficulty is configurable for every playstyle.
       <br/><br/>
-      <a href="https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod"><img src="https://img.shields.io/curseforge/dt/405076?style=flat-square&logo=curseforge&logoColor=white&label=CurseForge&labelColor=14141a&color=ff3d8b" alt="CurseForge downloads"></a>
-      <a href="https://modrinth.com/mod/epic-fight"><img src="https://img.shields.io/modrinth/dt/epic-fight?style=flat-square&logo=modrinth&logoColor=white&label=Modrinth&labelColor=14141a&color=6a3dff" alt="Modrinth downloads"></a>
-      <a href="https://epicfight-docs.readthedocs.io/en/latest/"><img src="https://img.shields.io/badge/Docs-wiki-6a3dff?style=flat-square&logo=readthedocs&logoColor=white&labelColor=14141a" alt="Docs"></a>
+      <a href="https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod"><img src="https://img.shields.io/curseforge/dt/405076?style=flat-square&logo=curseforge&logoColor=white&label=CurseForge&labelColor=0d2b33&color=e5483f" alt="CurseForge downloads"></a>
+      <a href="https://modrinth.com/mod/epic-fight"><img src="https://img.shields.io/modrinth/dt/epic-fight?style=flat-square&logo=modrinth&logoColor=white&label=Modrinth&labelColor=0d2b33&color=27877a" alt="Modrinth downloads"></a>
+      <a href="https://epicfight-docs.readthedocs.io/en/latest/"><img src="https://img.shields.io/badge/Docs-wiki-27877a?style=flat-square&logo=readthedocs&logoColor=white&labelColor=0d2b33" alt="Docs"></a>
       <br/>
       <sub><code>FORGE · NEOFORGE</code> &nbsp; <code>1.12.2 → 1.21.1</code></sub>
     </td>
@@ -83,9 +98,9 @@ Our mark is the mechanism's idea in its simplest form. Three tiles, Λ, T and K,
       <br clear="left"/><br/>
       Cliff grabs, wall jumps, dodge rolls, breakfalls and vaults, with a skill tree to unlock them. Created by <a href="https://github.com/alRex-U">alRex-U</a>.
       <br/><br/>
-      <a href="https://www.curseforge.com/minecraft/mc-mods/parcool"><img src="https://img.shields.io/curseforge/dt/482378?style=flat-square&logo=curseforge&logoColor=white&label=CurseForge&labelColor=14141a&color=ff3d8b" alt="CurseForge downloads"></a>
-      <a href="https://modrinth.com/mod/parcool"><img src="https://img.shields.io/modrinth/dt/parcool?style=flat-square&logo=modrinth&logoColor=white&label=Modrinth&labelColor=14141a&color=6a3dff" alt="Modrinth downloads"></a>
-      <a href="https://github.com/alRex-U/ParCool/wiki"><img src="https://img.shields.io/badge/Docs-wiki-6a3dff?style=flat-square&logo=github&logoColor=white&labelColor=14141a" alt="Wiki"></a>
+      <a href="https://www.curseforge.com/minecraft/mc-mods/parcool"><img src="https://img.shields.io/curseforge/dt/482378?style=flat-square&logo=curseforge&logoColor=white&label=CurseForge&labelColor=0d2b33&color=e5483f" alt="CurseForge downloads"></a>
+      <a href="https://modrinth.com/mod/parcool"><img src="https://img.shields.io/modrinth/dt/parcool?style=flat-square&logo=modrinth&logoColor=white&label=Modrinth&labelColor=0d2b33&color=27877a" alt="Modrinth downloads"></a>
+      <a href="https://github.com/alRex-U/ParCool/wiki"><img src="https://img.shields.io/badge/Docs-wiki-27877a?style=flat-square&logo=github&logoColor=white&labelColor=0d2b33" alt="Wiki"></a>
       <br/>
       <sub><code>FORGE · NEOFORGE · FABRIC</code> &nbsp; <code>1.16.5 → 1.21.x</code></sub>
     </td>
@@ -103,8 +118,8 @@ Our mark is the mechanism's idea in its simplest form. Three tiles, Λ, T and K,
       <b><a href="https://github.com/Antikythera-Studios/epicskills">Epic Fight: Skill Tree</a></b><br/>
       <sub>Replaces random skill books with a skill tree.</sub>
       <br clear="left"/>
-      <a href="https://www.curseforge.com/minecraft/mc-mods/epic-fight-skill-tree"><img src="https://img.shields.io/curseforge/dt/1295882?style=flat-square&logo=curseforge&logoColor=white&label=&labelColor=14141a&color=ff3d8b" alt="CurseForge downloads"></a>
-      <a href="https://modrinth.com/mod/epic-fight-skill-tree"><img src="https://img.shields.io/modrinth/dt/epic-fight-skill-tree?style=flat-square&logo=modrinth&logoColor=white&label=&labelColor=14141a&color=6a3dff" alt="Modrinth downloads"></a>
+      <a href="https://www.curseforge.com/minecraft/mc-mods/epic-fight-skill-tree"><img src="https://img.shields.io/curseforge/dt/1295882?style=flat-square&logo=curseforge&logoColor=white&label=&labelColor=0d2b33&color=e5483f" alt="CurseForge downloads"></a>
+      <a href="https://modrinth.com/mod/epic-fight-skill-tree"><img src="https://img.shields.io/modrinth/dt/epic-fight-skill-tree?style=flat-square&logo=modrinth&logoColor=white&label=&labelColor=0d2b33&color=27877a" alt="Modrinth downloads"></a>
     </td>
     <td width="50%" valign="top">
       <b><a href="https://github.com/Antikythera-Studios/epicparcool">Epic ParCool</a></b><br/>
@@ -125,9 +140,12 @@ Our mark is the mechanism's idea in its simplest form. Three tiles, Λ, T and K,
 
 </details>
 
-<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/divider.svg" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/divider.svg" alt="" width="100%">
 
-<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/h-renewed.svg" alt="Renewed Classics" height="72">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/h-renewed-dark.svg">
+  <img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/h-renewed-light.svg" alt="Renewed Classics" height="72">
+</picture>
 
 Well-loved mods, rebuilt for modern Minecraft on Forge, NeoForge and Fabric, with credit to their original authors.
 
@@ -140,8 +158,8 @@ Well-loved mods, rebuilt for modern Minecraft on Forge, NeoForge and Fabric, wit
       <br clear="left"/><br/>
       More than 70 rare trinkets with abilities that change how you play.
       <br/><br/>
-      <a href="https://www.curseforge.com/minecraft/mc-mods/lost-trinkets-renewed"><img src="https://img.shields.io/curseforge/dt/1501594?style=flat-square&logo=curseforge&logoColor=white&label=&labelColor=14141a&color=ff3d8b" alt="CurseForge downloads"></a>
-      <a href="https://modrinth.com/mod/lost-trinkets-renewed"><img src="https://img.shields.io/modrinth/dt/lost-trinkets-renewed?style=flat-square&logo=modrinth&logoColor=white&label=&labelColor=14141a&color=6a3dff" alt="Modrinth downloads"></a>
+      <a href="https://www.curseforge.com/minecraft/mc-mods/lost-trinkets-renewed"><img src="https://img.shields.io/curseforge/dt/1501594?style=flat-square&logo=curseforge&logoColor=white&label=&labelColor=0d2b33&color=e5483f" alt="CurseForge downloads"></a>
+      <a href="https://modrinth.com/mod/lost-trinkets-renewed"><img src="https://img.shields.io/modrinth/dt/lost-trinkets-renewed?style=flat-square&logo=modrinth&logoColor=white&label=&labelColor=0d2b33&color=27877a" alt="Modrinth downloads"></a>
     </td>
     <td width="33%" valign="top">
       <img src="https://cdn.modrinth.com/data/G7zR9HGM/632e5d5d66e8ac2f40ddcb5535cae87541ac0e4f_96.webp" width="40" align="left" alt="Hats Renewed icon">
@@ -150,8 +168,8 @@ Well-loved mods, rebuilt for modern Minecraft on Forge, NeoForge and Fabric, wit
       <br clear="left"/><br/>
       More than 430 collectible hats, with rarities, custom colors and trading.
       <br/><br/>
-      <a href="https://www.curseforge.com/minecraft/mc-mods/hats-renewed"><img src="https://img.shields.io/curseforge/dt/1526345?style=flat-square&logo=curseforge&logoColor=white&label=&labelColor=14141a&color=ff3d8b" alt="CurseForge downloads"></a>
-      <a href="https://modrinth.com/mod/hats-renewed"><img src="https://img.shields.io/modrinth/dt/hats-renewed?style=flat-square&logo=modrinth&logoColor=white&label=&labelColor=14141a&color=6a3dff" alt="Modrinth downloads"></a>
+      <a href="https://www.curseforge.com/minecraft/mc-mods/hats-renewed"><img src="https://img.shields.io/curseforge/dt/1526345?style=flat-square&logo=curseforge&logoColor=white&label=&labelColor=0d2b33&color=e5483f" alt="CurseForge downloads"></a>
+      <a href="https://modrinth.com/mod/hats-renewed"><img src="https://img.shields.io/modrinth/dt/hats-renewed?style=flat-square&logo=modrinth&logoColor=white&label=&labelColor=0d2b33&color=27877a" alt="Modrinth downloads"></a>
     </td>
     <td width="33%" valign="top">
       <img src="https://cdn.modrinth.com/data/Fq25IOS1/b7adeda9d4c4b2fc7398da00bbe1632c34b108e8.png" width="40" align="left" alt="Sanity icon">
@@ -160,15 +178,18 @@ Well-loved mods, rebuilt for modern Minecraft on Forge, NeoForge and Fabric, wit
       <br clear="left"/><br/>
       A Don't Starve-style sanity meter. Let it drop and the world starts to distort.
       <br/><br/>
-      <a href="https://www.curseforge.com/minecraft/mc-mods/sanity-renewed"><img src="https://img.shields.io/curseforge/dt/1547994?style=flat-square&logo=curseforge&logoColor=white&label=&labelColor=14141a&color=ff3d8b" alt="CurseForge downloads"></a>
-      <a href="https://modrinth.com/mod/sanity-renewed"><img src="https://img.shields.io/modrinth/dt/sanity-renewed?style=flat-square&logo=modrinth&logoColor=white&label=&labelColor=14141a&color=6a3dff" alt="Modrinth downloads"></a>
+      <a href="https://www.curseforge.com/minecraft/mc-mods/sanity-renewed"><img src="https://img.shields.io/curseforge/dt/1547994?style=flat-square&logo=curseforge&logoColor=white&label=&labelColor=0d2b33&color=e5483f" alt="CurseForge downloads"></a>
+      <a href="https://modrinth.com/mod/sanity-renewed"><img src="https://img.shields.io/modrinth/dt/sanity-renewed?style=flat-square&logo=modrinth&logoColor=white&label=&labelColor=0d2b33&color=27877a" alt="Modrinth downloads"></a>
     </td>
   </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/divider.svg" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/divider.svg" alt="" width="100%">
 
-<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/h-new.svg" alt="New Projects" height="72">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/h-new-dark.svg">
+  <img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/h-new-light.svg" alt="New Projects" height="72">
+</picture>
 
 <table>
   <tr>
@@ -182,17 +203,20 @@ Well-loved mods, rebuilt for modern Minecraft on Forge, NeoForge and Fabric, wit
       <br clear="left"/><br/>
       Turns every container screen into a window you can drag, pin, group into tabs, minimize to a taskbar and keep open alongside others. Works with JEI, Sophisticated Storage and Backpacks, FTB Library and more.
       <br/><br/>
-      <a href="https://www.curseforge.com/minecraft/mc-mods/windowed-guis"><img src="https://img.shields.io/curseforge/dt/1592886?style=flat-square&logo=curseforge&logoColor=white&label=CurseForge&labelColor=14141a&color=ff3d8b" alt="CurseForge downloads"></a>
-      <a href="https://modrinth.com/mod/windowed-guis"><img src="https://img.shields.io/modrinth/dt/windowed-guis?style=flat-square&logo=modrinth&logoColor=white&label=Modrinth&labelColor=14141a&color=6a3dff" alt="Modrinth downloads"></a>
+      <a href="https://www.curseforge.com/minecraft/mc-mods/windowed-guis"><img src="https://img.shields.io/curseforge/dt/1592886?style=flat-square&logo=curseforge&logoColor=white&label=CurseForge&labelColor=0d2b33&color=e5483f" alt="CurseForge downloads"></a>
+      <a href="https://modrinth.com/mod/windowed-guis"><img src="https://img.shields.io/modrinth/dt/windowed-guis?style=flat-square&logo=modrinth&logoColor=white&label=Modrinth&labelColor=0d2b33&color=27877a" alt="Modrinth downloads"></a>
       <br/>
       <sub><code>FORGE · NEOFORGE · FABRIC</code> &nbsp; <code>1.18.2 → 1.21.1</code></sub>
     </td>
   </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/divider.svg" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/divider.svg" alt="" width="100%">
 
-<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/h-creators.svg" alt="ATK Creators" height="72">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/h-creators-dark.svg">
+  <img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/h-creators-light.svg" alt="ATK Creators" height="72">
+</picture>
 
 ATK Creators is our media and talent division. We work with **small and mid-sized YouTubers and virtual influencers** who want a studio behind them, not just a manager.
 
@@ -214,12 +238,15 @@ ATK Creators is our media and talent division. We work with **small and mid-size
 </table>
 
 <p>
-  <a href="https://discord.com/invite/NbAJwj8RHg"><img src="https://img.shields.io/badge/Apply%20as%20a%20creator-via%20Discord-ff3d8b?style=for-the-badge&logo=discord&logoColor=white&labelColor=14141a" alt="Apply as a creator"></a>
+  <a href="https://discord.com/invite/NbAJwj8RHg"><img src="https://img.shields.io/badge/Apply%20as%20a%20creator-via%20Discord-e5483f?style=for-the-badge&logo=discord&logoColor=white&labelColor=0d2b33" alt="Apply as a creator"></a>
 </p>
 
-<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/divider.svg" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/divider.svg" alt="" width="100%">
 
-<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/h-contact.svg" alt="Work With Us" height="72">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/h-contact-dark.svg">
+  <img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/h-contact-light.svg" alt="Work With Us" height="72">
+</picture>
 
 <table>
   <tr>
@@ -240,9 +267,12 @@ ATK Creators is our media and talent division. We work with **small and mid-size
 
 The best way to reach us is our [Discord server](https://discord.com/invite/NbAJwj8RHg).
 
-<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/divider.svg" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/divider.svg" alt="" width="100%">
 
-<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/h-partners.svg" alt="Partners" height="72">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/h-partners-dark.svg">
+  <img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/h-partners-light.svg" alt="Partners" height="72">
+</picture>
 
 <table>
   <tr>
@@ -258,4 +288,7 @@ The best way to reach us is our [Discord server](https://discord.com/invite/NbAJ
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/assets/footer-light.svg" alt="© Antikythera Studios" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/footer-dark.svg">
+  <img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/footer-light.svg" alt="© Antikythera Studios" width="100%">
+</picture>

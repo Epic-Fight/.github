@@ -35,7 +35,7 @@ ATK Studios is a technology-focused studio that builds solutions across gaming a
 
 The name comes from the **Antikythera mechanism**, the earliest known analog and planetary computer. Its discovery changed what we believed was technologically possible in the ancient world. We take that as our standard: build things that move the field forward.
 
-Our mark is the mechanism's idea in its simplest form. Three tiles, Λ, T and K, fit together into one solid piece.
+Our mark is a ship's helm filed by hand, like the mechanism's own bronze wheels. The mechanism was raised from a shipwreck in pieces, so one piece of the helm has broken away and is lifting free.
 
 <img src="https://raw.githubusercontent.com/Antikythera-Studios/atk-resources/Wiki-Images/Icons/profile/divider.svg" alt="" width="100%">
 
